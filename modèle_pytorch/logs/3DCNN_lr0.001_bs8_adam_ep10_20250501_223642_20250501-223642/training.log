@@ -1,0 +1,21 @@
+2025-05-01 22:36:42,914 - INFO - Configuration saved
+2025-05-01 22:36:42,914 - INFO - Starting training on device: cuda
+2025-05-01 22:36:42,914 - INFO - Loading data...
+2025-05-01 22:36:42,937 - INFO - Classes: ['Mésange charbonnière', 'Pinson du Nord', 'Mésange noire', 'Rougegorge familier', 'Sittelle torchepot', 'Moineau domestique', 'Mésange nonnette', 'Mésange bleue', "Verdier d'Europe", 'Chardonneret élégant']
+2025-05-01 22:36:42,937 - INFO - Creating model...
+2025-05-01 22:36:49,925 - INFO - Starting training for 10 epochs...
+2025-05-01 22:44:41,237 - INFO - Epoch 1/10 - Train Loss: 1.9932, Train Acc: 0.2390 - Val Loss: 3.7496, Val Acc: 0.0228
+2025-05-01 22:44:43,006 - INFO - New best model at epoch 1 with val_loss: 3.7496
+2025-05-01 22:51:49,124 - INFO - Epoch 2/10 - Train Loss: 1.9077, Train Acc: 0.2601 - Val Loss: 4.1487, Val Acc: 0.0398
+2025-05-01 22:58:56,566 - INFO - Epoch 3/10 - Train Loss: 1.8729, Train Acc: 0.2543 - Val Loss: 3.4223, Val Acc: 0.0495
+2025-05-01 22:58:57,416 - INFO - New best model at epoch 3 with val_loss: 3.4223
+2025-05-01 23:04:12,091 - INFO - Epoch 4/10 - Train Loss: 1.8236, Train Acc: 0.2821 - Val Loss: 3.5499, Val Acc: 0.0571
+2025-05-01 23:09:28,803 - INFO - Epoch 5/10 - Train Loss: 1.8172, Train Acc: 0.2821 - Val Loss: 3.8050, Val Acc: 0.0351
+2025-05-01 23:14:06,992 - INFO - Epoch 6/10 - Train Loss: 1.7654, Train Acc: 0.3008 - Val Loss: 3.6652, Val Acc: 0.0391
+2025-05-01 23:18:43,259 - INFO - Epoch 7/10 - Train Loss: 1.7141, Train Acc: 0.3247 - Val Loss: 3.9606, Val Acc: 0.0604
+2025-05-01 23:23:09,483 - INFO - Epoch 8/10 - Train Loss: 1.6804, Train Acc: 0.3372 - Val Loss: 3.7243, Val Acc: 0.0553
+2025-05-01 23:27:53,598 - INFO - Epoch 9/10 - Train Loss: 1.6397, Train Acc: 0.3563 - Val Loss: 3.5501, Val Acc: 0.0846
+2025-05-01 23:32:06,525 - INFO - Epoch 10/10 - Train Loss: 1.5955, Train Acc: 0.3688 - Val Loss: 4.4536, Val Acc: 0.0586
+2025-05-01 23:32:07,315 - INFO - Early stopping triggered after 10 epochs
+2025-05-01 23:32:07,931 - INFO - Final evaluation on validation set...
+2025-05-01 23:34:16,175 - INFO - Training completed!

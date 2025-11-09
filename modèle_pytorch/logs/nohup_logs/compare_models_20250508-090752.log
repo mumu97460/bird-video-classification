@@ -1,0 +1,8 @@
+nohup: les entrées sont ignorées
+Chargement de la configuration depuis ./config/config.yaml...
+Utilisation du dataset spécifié: ../stratified_bird_dataset_2025-05-04/
+Chemin du dataset: ../stratified_bird_dataset_2025-05-04/
+Using device: cuda
+Chargement des données de test...
+Classes: ['Chardonneret élégant', 'Merle noir', 'Moineau domestique', 'Moineau friquet', 'Mésange bleue', 'Mésange charbonnière', 'Mésange noire', 'Mésange nonnette', 'Pic épeiche', 'Pinson des arbres', 'Pinson du Nord', 'Rougegorge familier', 'Sittelle torchepot', 'Tarin des aulnes', "Verdier d'Europe"]
+Aucun modèle trouvé dans modèles_a_evaluer/

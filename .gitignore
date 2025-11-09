@@ -1,0 +1,12 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+data_split/
+data_split/*
+*.mp4
+Splits
+Splits/
+Splits/*
+dataset_reports
+dataset_reports/
+dataset_reports/*

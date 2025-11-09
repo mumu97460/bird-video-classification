@@ -1,0 +1,8 @@
+{
+    "epochs": 75,
+    "batch_size": 8,
+    "optimizer": "Adam",
+    "loss_function": "CrossEntropyLoss",
+    "device": "cuda",
+    "patience": 15
+}

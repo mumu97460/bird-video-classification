@@ -1,0 +1,36 @@
+{
+    "model_name": "best_model_epoch12_loss1.2762.pth",
+    "evaluation_date": "2025-05-01 13:43:57",
+    "test_accuracy": "0.6200",
+    "test_loss": "1.2715",
+    "model_epoch": 11,
+    "validation_accuracy": "0.5800",
+    "best_performing_classes": [
+        {
+            "class": "Choucas des tours",
+            "f1_score": "0.9474"
+        },
+        {
+            "class": "Accenteur mouchet",
+            "f1_score": "0.8571"
+        },
+        {
+            "class": "Pic \u00e9peiche",
+            "f1_score": "0.7778"
+        }
+    ],
+    "worst_performing_classes": [
+        {
+            "class": "Rougegorge familier",
+            "f1_score": "0.3077"
+        },
+        {
+            "class": "Pinson des arbres",
+            "f1_score": "0.2857"
+        },
+        {
+            "class": "Grosbec casse-noyaux",
+            "f1_score": "0.2857"
+        }
+    ]
+}

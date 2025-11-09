@@ -1,0 +1,100 @@
+{
+    "evaluation_date": "2025-05-01T13:43:57.718494",
+    "model_path": "./logs/3DCNN_lr1e-4_bs8_adam_ep75_20250501_133050_20250501-133050/models/best_model_epoch12_loss1.2762.pth",
+    "model_info": {
+        "epoch": 11,
+        "val_loss": 1.276242381334305,
+        "val_accuracy": 0.58
+    },
+    "test_metrics": {
+        "test_loss": 1.2715245008468627,
+        "test_accuracy": 0.62
+    },
+    "classification_report": {
+        "Accenteur mouchet": {
+            "precision": 0.8181818181818182,
+            "recall": 0.9,
+            "f1-score": 0.8571428571428572,
+            "support": 10.0
+        },
+        "Chardonneret \u00e9l\u00e9gant, verdier d'Europe": {
+            "precision": 0.34615384615384615,
+            "recall": 0.9,
+            "f1-score": 0.5,
+            "support": 10.0
+        },
+        "Choucas des tours": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1-score": 0.9473684210526316,
+            "support": 10.0
+        },
+        "Geai des ch\u00eanes": {
+            "precision": 0.6363636363636364,
+            "recall": 0.7,
+            "f1-score": 0.6666666666666666,
+            "support": 10.0
+        },
+        "Grosbec casse-noyaux": {
+            "precision": 0.2727272727272727,
+            "recall": 0.3,
+            "f1-score": 0.28571428571428564,
+            "support": 10.0
+        },
+        "Pic \u00e9peiche": {
+            "precision": 0.875,
+            "recall": 0.7,
+            "f1-score": 0.7777777777777777,
+            "support": 10.0
+        },
+        "Pie bavarde": {
+            "precision": 0.7272727272727273,
+            "recall": 0.8,
+            "f1-score": 0.761904761904762,
+            "support": 10.0
+        },
+        "Pinson des arbres": {
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1-score": 0.28571428571428575,
+            "support": 10.0
+        },
+        "Rougegorge familier": {
+            "precision": 0.6666666666666666,
+            "recall": 0.2,
+            "f1-score": 0.30769230769230765,
+            "support": 10.0
+        },
+        "Tourterelle turque": {
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1-score": 0.7499999999999999,
+            "support": 10.0
+        },
+        "accuracy": 0.62,
+        "macro avg": {
+            "precision": 0.6842365967365968,
+            "recall": 0.62,
+            "f1-score": 0.6139981363665574,
+            "support": 100.0
+        },
+        "weighted avg": {
+            "precision": 0.6842365967365968,
+            "recall": 0.62,
+            "f1-score": 0.6139981363665575,
+            "support": 100.0
+        }
+    },
+    "class_names": [
+        "Accenteur mouchet",
+        "Chardonneret \u00e9l\u00e9gant, verdier d'Europe",
+        "Choucas des tours",
+        "Geai des ch\u00eanes",
+        "Grosbec casse-noyaux",
+        "Pic \u00e9peiche",
+        "Pie bavarde",
+        "Pinson des arbres",
+        "Rougegorge familier",
+        "Tourterelle turque"
+    ]
+}

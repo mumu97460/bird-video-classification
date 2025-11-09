@@ -1,0 +1,6 @@
+{
+    "epoch": 33,
+    "val_loss": 1.1242780658602713,
+    "val_acc": 0.63,
+    "file_path": "logs/3DCNN_lr1e-4_bs8_adam_ep75_20250501_133050_20250501-133050/models/best_model_epoch33_loss1.1243.pth"
+}

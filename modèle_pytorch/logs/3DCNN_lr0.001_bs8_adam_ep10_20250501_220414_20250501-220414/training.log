@@ -1,0 +1,18 @@
+2025-05-01 22:04:14,369 - INFO - Configuration saved
+2025-05-01 22:04:14,369 - INFO - Starting training on device: cuda
+2025-05-01 22:04:14,369 - INFO - Loading data...
+2025-05-01 22:04:14,372 - INFO - Classes: ['Mésange charbonnière', 'Rougegorge familier', 'Moineau domestique', 'Mésange bleue', "Verdier d'Europe"]
+2025-05-01 22:04:14,372 - INFO - Creating model...
+2025-05-01 22:04:19,981 - INFO - Starting training for 10 epochs...
+2025-05-01 22:04:42,101 - INFO - Epoch 1/10 - Train Loss: 1.4766, Train Acc: 0.3203 - Val Loss: 1.6179, Val Acc: 0.1756
+2025-05-01 22:04:43,113 - INFO - New best model at epoch 1 with val_loss: 1.6179
+2025-05-01 22:05:00,563 - INFO - Epoch 2/10 - Train Loss: 1.4596, Train Acc: 0.3516 - Val Loss: 8.1407, Val Acc: 0.1985
+2025-05-01 22:05:18,163 - INFO - Epoch 3/10 - Train Loss: 1.4233, Train Acc: 0.3750 - Val Loss: 11.1031, Val Acc: 0.2366
+2025-05-01 22:05:36,391 - INFO - Epoch 4/10 - Train Loss: 1.4484, Train Acc: 0.3672 - Val Loss: 3.4078, Val Acc: 0.1756
+2025-05-01 22:05:54,267 - INFO - Epoch 5/10 - Train Loss: 1.3900, Train Acc: 0.4062 - Val Loss: 2.9605, Val Acc: 0.1603
+2025-05-01 22:06:12,139 - INFO - Epoch 6/10 - Train Loss: 1.3786, Train Acc: 0.4062 - Val Loss: 2.3623, Val Acc: 0.1832
+2025-05-01 22:06:29,790 - INFO - Epoch 7/10 - Train Loss: 1.3669, Train Acc: 0.3828 - Val Loss: 2.7432, Val Acc: 0.1069
+2025-05-01 22:06:46,501 - INFO - Epoch 8/10 - Train Loss: 1.3503, Train Acc: 0.3594 - Val Loss: 2.9686, Val Acc: 0.1374
+2025-05-01 22:06:47,084 - INFO - Early stopping triggered after 8 epochs
+2025-05-01 22:06:47,749 - INFO - Final evaluation on validation set...
+2025-05-01 22:06:55,519 - INFO - Training completed!

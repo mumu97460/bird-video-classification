@@ -1,0 +1,56 @@
+2025-05-01 13:30:51,854 - INFO - Configuration saved
+2025-05-01 13:30:51,854 - INFO - Starting training on device: cuda
+2025-05-01 13:30:51,854 - INFO - Loading data...
+2025-05-01 13:30:51,859 - INFO - Classes: ['Accenteur mouchet', "Chardonneret élégant, verdier d'Europe", 'Choucas des tours', 'Geai des chênes', 'Grosbec casse-noyaux', 'Pic épeiche', 'Pie bavarde', 'Pinson des arbres', 'Rougegorge familier', 'Tourterelle turque']
+2025-05-01 13:30:51,859 - INFO - Creating model...
+2025-05-01 13:30:59,327 - INFO - Starting training for 75 epochs...
+2025-05-01 13:31:26,174 - INFO - Epoch 1/75 - Train Loss: 2.1525, Train Acc: 0.2633 - Val Loss: 2.2518, Val Acc: 0.1400
+2025-05-01 13:31:26,966 - INFO - New best model at epoch 1 with val_loss: 2.2518
+2025-05-01 13:31:52,995 - INFO - Epoch 2/75 - Train Loss: 1.9039, Train Acc: 0.3433 - Val Loss: 1.7150, Val Acc: 0.3700
+2025-05-01 13:31:53,766 - INFO - New best model at epoch 2 with val_loss: 1.7150
+2025-05-01 13:32:19,438 - INFO - Epoch 3/75 - Train Loss: 1.7802, Train Acc: 0.3833 - Val Loss: 1.7369, Val Acc: 0.3900
+2025-05-01 13:32:45,444 - INFO - Epoch 4/75 - Train Loss: 1.7352, Train Acc: 0.4100 - Val Loss: 1.6574, Val Acc: 0.4200
+2025-05-01 13:32:46,197 - INFO - New best model at epoch 4 with val_loss: 1.6574
+2025-05-01 13:33:11,708 - INFO - Epoch 5/75 - Train Loss: 1.6583, Train Acc: 0.4333 - Val Loss: 1.8476, Val Acc: 0.2900
+2025-05-01 13:33:38,003 - INFO - Epoch 6/75 - Train Loss: 1.5861, Train Acc: 0.4667 - Val Loss: 1.5513, Val Acc: 0.5000
+2025-05-01 13:33:38,872 - INFO - New best model at epoch 6 with val_loss: 1.5513
+2025-05-01 13:34:04,220 - INFO - Epoch 7/75 - Train Loss: 1.5942, Train Acc: 0.4633 - Val Loss: 1.4795, Val Acc: 0.5000
+2025-05-01 13:34:05,047 - INFO - New best model at epoch 7 with val_loss: 1.4795
+2025-05-01 13:34:31,193 - INFO - Epoch 8/75 - Train Loss: 1.5147, Train Acc: 0.4800 - Val Loss: 1.4204, Val Acc: 0.4800
+2025-05-01 13:34:31,924 - INFO - New best model at epoch 8 with val_loss: 1.4204
+2025-05-01 13:34:57,460 - INFO - Epoch 9/75 - Train Loss: 1.4573, Train Acc: 0.5333 - Val Loss: 1.4268, Val Acc: 0.5100
+2025-05-01 13:35:23,491 - INFO - Epoch 10/75 - Train Loss: 1.4306, Train Acc: 0.5433 - Val Loss: 1.3829, Val Acc: 0.5100
+2025-05-01 13:35:24,259 - INFO - New best model at epoch 10 with val_loss: 1.3829
+2025-05-01 13:35:49,614 - INFO - Epoch 11/75 - Train Loss: 1.4236, Train Acc: 0.5533 - Val Loss: 1.4315, Val Acc: 0.4800
+2025-05-01 13:36:15,462 - INFO - Epoch 12/75 - Train Loss: 1.3811, Train Acc: 0.5400 - Val Loss: 1.2762, Val Acc: 0.5800
+2025-05-01 13:36:16,199 - INFO - New best model at epoch 12 with val_loss: 1.2762
+2025-05-01 13:36:42,217 - INFO - Epoch 13/75 - Train Loss: 1.3020, Train Acc: 0.5900 - Val Loss: 1.6417, Val Acc: 0.4400
+2025-05-01 13:37:18,859 - INFO - Epoch 14/75 - Train Loss: 1.3132, Train Acc: 0.5700 - Val Loss: 1.2772, Val Acc: 0.5800
+2025-05-01 13:37:57,440 - INFO - Epoch 15/75 - Train Loss: 1.2403, Train Acc: 0.5967 - Val Loss: 1.2805, Val Acc: 0.5300
+2025-05-01 13:38:23,932 - INFO - Epoch 16/75 - Train Loss: 1.2534, Train Acc: 0.5867 - Val Loss: 1.3373, Val Acc: 0.5500
+2025-05-01 13:38:50,926 - INFO - Epoch 17/75 - Train Loss: 1.2038, Train Acc: 0.6167 - Val Loss: 1.3989, Val Acc: 0.5400
+2025-05-01 13:39:18,216 - INFO - Epoch 18/75 - Train Loss: 1.2818, Train Acc: 0.6067 - Val Loss: 1.2515, Val Acc: 0.5700
+2025-05-01 13:39:18,963 - INFO - New best model at epoch 18 with val_loss: 1.2515
+2025-05-01 13:39:44,702 - INFO - Epoch 19/75 - Train Loss: 1.2153, Train Acc: 0.6133 - Val Loss: 1.3005, Val Acc: 0.5100
+2025-05-01 13:40:11,185 - INFO - Epoch 20/75 - Train Loss: 1.1764, Train Acc: 0.6433 - Val Loss: 1.3596, Val Acc: 0.5200
+2025-05-01 13:40:37,456 - INFO - Epoch 21/75 - Train Loss: 1.1273, Train Acc: 0.6500 - Val Loss: 1.2036, Val Acc: 0.6100
+2025-05-01 13:40:38,221 - INFO - New best model at epoch 21 with val_loss: 1.2036
+2025-05-01 13:41:04,199 - INFO - Epoch 22/75 - Train Loss: 1.1360, Train Acc: 0.6067 - Val Loss: 1.1897, Val Acc: 0.6000
+2025-05-01 13:41:05,367 - INFO - New best model at epoch 22 with val_loss: 1.1897
+2025-05-01 13:41:31,355 - INFO - Epoch 23/75 - Train Loss: 1.1281, Train Acc: 0.6600 - Val Loss: 1.3146, Val Acc: 0.5300
+2025-05-01 13:41:57,362 - INFO - Epoch 24/75 - Train Loss: 1.1094, Train Acc: 0.6800 - Val Loss: 1.6492, Val Acc: 0.4500
+2025-05-01 13:42:24,202 - INFO - Epoch 25/75 - Train Loss: 1.0963, Train Acc: 0.6433 - Val Loss: 1.2995, Val Acc: 0.5400
+2025-05-01 13:42:51,438 - INFO - Epoch 26/75 - Train Loss: 1.0540, Train Acc: 0.6633 - Val Loss: 1.2735, Val Acc: 0.5800
+2025-05-01 13:43:21,736 - INFO - Epoch 27/75 - Train Loss: 1.0229, Train Acc: 0.7033 - Val Loss: 1.2469, Val Acc: 0.6100
+2025-05-01 13:44:01,557 - INFO - Epoch 28/75 - Train Loss: 0.9650, Train Acc: 0.7033 - Val Loss: 1.2731, Val Acc: 0.5400
+2025-05-01 13:44:28,038 - INFO - Epoch 29/75 - Train Loss: 1.0445, Train Acc: 0.6400 - Val Loss: 1.4685, Val Acc: 0.5000
+2025-05-01 13:44:54,242 - INFO - Epoch 30/75 - Train Loss: 0.9773, Train Acc: 0.7000 - Val Loss: 1.2226, Val Acc: 0.5700
+2025-05-01 13:45:20,728 - INFO - Epoch 31/75 - Train Loss: 0.9868, Train Acc: 0.6867 - Val Loss: 1.4458, Val Acc: 0.5600
+2025-05-01 13:45:47,768 - INFO - Epoch 32/75 - Train Loss: 0.9828, Train Acc: 0.7033 - Val Loss: 1.1653, Val Acc: 0.6400
+2025-05-01 13:45:48,561 - INFO - New best model at epoch 32 with val_loss: 1.1653
+2025-05-01 13:46:15,001 - INFO - Epoch 33/75 - Train Loss: 0.9262, Train Acc: 0.7300 - Val Loss: 1.1243, Val Acc: 0.6300
+2025-05-01 13:46:15,800 - INFO - New best model at epoch 33 with val_loss: 1.1243
+2025-05-01 13:46:41,688 - INFO - Epoch 34/75 - Train Loss: 0.8540, Train Acc: 0.7367 - Val Loss: 1.4310, Val Acc: 0.5800
+2025-05-01 13:47:07,524 - INFO - Epoch 35/75 - Train Loss: 0.8775, Train Acc: 0.7167 - Val Loss: 1.2943, Val Acc: 0.5500
+2025-05-01 13:47:33,875 - INFO - Epoch 36/75 - Train Loss: 0.9202, Train Acc: 0.7067 - Val Loss: 1.2844, Val Acc: 0.5600
+2025-05-01 13:47:59,826 - INFO - Epoch 37/75 - Train Loss: 0.8897, Train Acc: 0.6933 - Val Loss: 1.2742, Val Acc: 0.6000

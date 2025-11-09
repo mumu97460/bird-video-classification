@@ -1,0 +1,20 @@
+Video: bubo_2021_11_04_14h20m17s.mp4
+Prediction: Mésange bleue
+Confidence: 0.2280
+
+Class probabilities:
+Mésange charbonnière: 0.1353
+Moineau domestique: 0.0146
+Mésange bleue: 0.2280
+Rougegorge familier: 0.0646
+Verdier d'Europe: 0.1482
+Chardonneret élégant: 0.1692
+Pinson du Nord: 0.0717
+Mésange nonnette: 0.0108
+Mésange noire: 0.0202
+Sittelle torchepot: 0.0305
+Moineau friquet: 0.0068
+Pic épeiche: 0.0622
+Merle noir: 0.0064
+Tarin des aulnes: 0.0183
+Pinson des arbres: 0.0132

@@ -1,0 +1,28 @@
+{
+    "data": {
+        "dataset_path": "../Splits/Split_20250504_111512_min500",
+        "n_frames": 10,
+        "frame_height": 224,
+        "frame_width": 224,
+        "batch_size": 8,
+        "num_workers": 4
+    },
+    "model": {
+        "num_classes": 15,
+        "height": 224,
+        "width": 224,
+        "input_frames": 10
+    },
+    "training": {
+        "epochs": 75,
+        "learning_rate": "1e-4",
+        "weight_decay": "1e-5",
+        "patience": 15,
+        "optimizer": "adam"
+    },
+    "logging": {
+        "tensorboard_dir": "./logs/tensorboard",
+        "save_dir": "./logs",
+        "run_name": "3DCNN_lr1e-4_bs8_adam_ep75_20250504_132554"
+    }
+}

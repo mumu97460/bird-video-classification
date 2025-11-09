@@ -1,0 +1,10 @@
+{
+    "training_completed": true,
+    "total_epochs": 8,
+    "best_epoch": 1,
+    "best_val_loss": 1.6179,
+    "best_val_acc": 0.17557251908396945,
+    "final_val_loss": 3.0010792713128884,
+    "final_val_acc": 0.1450381679389313,
+    "best_model_path": "logs/3DCNN_lr0.001_bs8_adam_ep10_20250501_220414_20250501-220414/models/best_model_epoch1_loss1.6179.pth"
+}

@@ -1,0 +1,396 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rapport de Comparaison des Modèles</title>
+        <link rel='stylesheet' href='static/report_style.css'>
+    </head>
+    <body>
+        <div class="header-container">
+            <h1>Rapport de Comparaison des Modèles de Classification Vidéo</h1>
+        </div>
+        
+        <p class="summary-box">
+            <strong>Date du rapport:</strong> 08/05/2025 10:09:02<br>
+            <strong>Nombre de modèles évalués:</strong> 2<br>
+            <strong>Meilleur modèle:</strong> best_model_epoch43_loss0.2358 
+            <span class="badge badge-secondary">F1: 0.9265</span>
+            <span class="badge badge-primary">Accuracy: 0.9264</span>
+        </p>
+        
+        <div class="metric-grid">
+            <div class="metric-card">
+                <div class="metric-value">92.6%</div>
+                <div class="metric-label">Meilleure Précision</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.9265</div>
+                <div class="metric-label">Meilleur F1 pondéré</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.8930</div>
+                <div class="metric-label">Meilleur F1 macro</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">92.4%</div>
+                <div class="metric-label">Précision moyenne</div>
+            </div>
+        </div>
+        
+        <h2>Résumé des performances</h2>
+        <table>
+            <tr>
+                <th>Rang</th>
+                <th>Modèle</th>
+                <th>Epoch</th>
+                <th>Accuracy</th>
+                <th>Macro F1</th>
+                <th>Weighted F1</th>
+            </tr>
+    
+            <tr class="highlight">
+                <td>1</td>
+                <td>best_model_epoch43_loss0.2358</td>
+                <td>och43</td>
+                <td>0.9264</td>
+                <td>0.8930</td>
+                <td>0.9265</td>
+            </tr>
+        
+            <tr class="">
+                <td>2</td>
+                <td>best_model_epoch32_loss0.2435</td>
+                <td>och32</td>
+                <td>0.9222</td>
+                <td>0.8880</td>
+                <td>0.9223</td>
+            </tr>
+        
+        </table>
+        
+        <h2>Visualisations comparatives</h2>
+        <div class="metrics-container">
+            <div class="metrics-box">
+                <h3>Métriques globales</h3>
+                <img src="global_metrics_comparison.png" alt="Comparaison des métriques globales">
+            </div>
+            <div class="metrics-box">
+                <h3>F1-Scores par classe</h3>
+                <img src="class_f1_comparison.png" alt="Comparaison des F1-Scores par classe">
+            </div>
+        </div>
+        
+        <h2>Détails par modèle</h2>
+    
+        <div class="model-section best-model">
+            <h3>🏆 best_model_epoch43_loss0.2358</h3>
+            <div class="metrics-container">
+                <div class="metrics-box">
+                    <h4>Informations du modèle</h4>
+                    <table>
+                        <tr><th>Paramètre</th><th>Valeur</th></tr>
+                        <tr><td>Epoch</td><td>och43</td></tr>
+                        <tr><td>Accuracy</td><td>0.9264</td></tr>
+                        <tr><td>Macro F1</td><td>0.8930</td></tr>
+                        <tr><td>Weighted F1</td><td>0.9265</td></tr>
+                    </table>
+                </div>
+                <div class="metrics-box">
+                    <h4>Matrice de confusion</h4>
+                    <img src="confusion_matrix_best_model_epoch43_loss0.2358.png" alt="Matrice de confusion pour best_model_epoch43_loss0.2358">
+                </div>
+            </div>
+            
+            <h4>Métriques par classe</h4>
+            <table>
+                <tr>
+                    <th>Classe</th>
+                    <th>Precision</th>
+                    <th>Recall</th>
+                    <th>F1-Score</th>
+                    <th>Support</th>
+                </tr>
+        
+                <tr>
+                    <td>Chardonneret élégant</td>
+                    <td>0.9236</td>
+                    <td>0.9758</td>
+                    <td>0.9490</td>
+                    <td>1115.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Merle noir</td>
+                    <td>0.9877</td>
+                    <td>0.8889</td>
+                    <td>0.9357</td>
+                    <td>90.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Moineau domestique</td>
+                    <td>0.9696</td>
+                    <td>0.9696</td>
+                    <td>0.9696</td>
+                    <td>2271.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Moineau friquet</td>
+                    <td>0.9412</td>
+                    <td>0.7887</td>
+                    <td>0.8582</td>
+                    <td>142.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Mésange bleue</td>
+                    <td>0.9134</td>
+                    <td>0.8889</td>
+                    <td>0.9010</td>
+                    <td>2124.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Mésange charbonnière</td>
+                    <td>0.9319</td>
+                    <td>0.9172</td>
+                    <td>0.9245</td>
+                    <td>3851.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Mésange noire</td>
+                    <td>0.7737</td>
+                    <td>0.8171</td>
+                    <td>0.7948</td>
+                    <td>339.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Mésange nonnette</td>
+                    <td>0.8276</td>
+                    <td>0.8705</td>
+                    <td>0.8485</td>
+                    <td>386.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Pic épeiche</td>
+                    <td>0.9455</td>
+                    <td>0.8320</td>
+                    <td>0.8851</td>
+                    <td>125.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Pinson des arbres</td>
+                    <td>0.7674</td>
+                    <td>0.8148</td>
+                    <td>0.7904</td>
+                    <td>81.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Pinson du Nord</td>
+                    <td>0.8875</td>
+                    <td>0.9147</td>
+                    <td>0.9009</td>
+                    <td>457.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Rougegorge familier</td>
+                    <td>0.9385</td>
+                    <td>0.9596</td>
+                    <td>0.9490</td>
+                    <td>1511.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Sittelle torchepot</td>
+                    <td>0.8000</td>
+                    <td>0.9312</td>
+                    <td>0.8606</td>
+                    <td>189.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Tarin des aulnes</td>
+                    <td>0.9200</td>
+                    <td>0.8313</td>
+                    <td>0.8734</td>
+                    <td>83.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Verdier d'Europe</td>
+                    <td>0.9595</td>
+                    <td>0.9491</td>
+                    <td>0.9543</td>
+                    <td>1199.0</td>
+                </tr>
+            
+            </table>
+        </div>
+        
+        <div class="model-section">
+            <h3>best_model_epoch32_loss0.2435</h3>
+            <div class="metrics-container">
+                <div class="metrics-box">
+                    <h4>Informations du modèle</h4>
+                    <table>
+                        <tr><th>Paramètre</th><th>Valeur</th></tr>
+                        <tr><td>Epoch</td><td>och32</td></tr>
+                        <tr><td>Accuracy</td><td>0.9222</td></tr>
+                        <tr><td>Macro F1</td><td>0.8880</td></tr>
+                        <tr><td>Weighted F1</td><td>0.9223</td></tr>
+                    </table>
+                </div>
+                <div class="metrics-box">
+                    <h4>Matrice de confusion</h4>
+                    <img src="confusion_matrix_best_model_epoch32_loss0.2435.png" alt="Matrice de confusion pour best_model_epoch32_loss0.2435">
+                </div>
+            </div>
+            
+            <h4>Métriques par classe</h4>
+            <table>
+                <tr>
+                    <th>Classe</th>
+                    <th>Precision</th>
+                    <th>Recall</th>
+                    <th>F1-Score</th>
+                    <th>Support</th>
+                </tr>
+        
+                <tr>
+                    <td>Chardonneret élégant</td>
+                    <td>0.9681</td>
+                    <td>0.9516</td>
+                    <td>0.9597</td>
+                    <td>1115.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Merle noir</td>
+                    <td>0.8660</td>
+                    <td>0.9333</td>
+                    <td>0.8984</td>
+                    <td>90.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Moineau domestique</td>
+                    <td>0.9655</td>
+                    <td>0.9723</td>
+                    <td>0.9688</td>
+                    <td>2271.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Moineau friquet</td>
+                    <td>0.8844</td>
+                    <td>0.9155</td>
+                    <td>0.8997</td>
+                    <td>142.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Mésange bleue</td>
+                    <td>0.9049</td>
+                    <td>0.8865</td>
+                    <td>0.8956</td>
+                    <td>2124.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Mésange charbonnière</td>
+                    <td>0.9172</td>
+                    <td>0.9177</td>
+                    <td>0.9174</td>
+                    <td>3851.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Mésange noire</td>
+                    <td>0.7913</td>
+                    <td>0.8053</td>
+                    <td>0.7982</td>
+                    <td>339.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Mésange nonnette</td>
+                    <td>0.7500</td>
+                    <td>0.8627</td>
+                    <td>0.8024</td>
+                    <td>386.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Pic épeiche</td>
+                    <td>0.9292</td>
+                    <td>0.8400</td>
+                    <td>0.8824</td>
+                    <td>125.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Pinson des arbres</td>
+                    <td>0.9623</td>
+                    <td>0.6296</td>
+                    <td>0.7612</td>
+                    <td>81.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Pinson du Nord</td>
+                    <td>0.8742</td>
+                    <td>0.9278</td>
+                    <td>0.9002</td>
+                    <td>457.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Rougegorge familier</td>
+                    <td>0.9489</td>
+                    <td>0.9471</td>
+                    <td>0.9480</td>
+                    <td>1511.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Sittelle torchepot</td>
+                    <td>0.9006</td>
+                    <td>0.8624</td>
+                    <td>0.8811</td>
+                    <td>189.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Tarin des aulnes</td>
+                    <td>0.9846</td>
+                    <td>0.7711</td>
+                    <td>0.8649</td>
+                    <td>83.0</td>
+                </tr>
+            
+                <tr>
+                    <td>Verdier d'Europe</td>
+                    <td>0.9379</td>
+                    <td>0.9450</td>
+                    <td>0.9414</td>
+                    <td>1199.0</td>
+                </tr>
+            
+            </table>
+        </div>
+        
+        <footer>
+            <p>Ce rapport a été généré automatiquement par le script de comparaison de modèles.</p>
+        </footer>
+    </body>
+    </html>
+    

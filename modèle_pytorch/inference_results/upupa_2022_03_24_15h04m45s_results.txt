@@ -1,0 +1,20 @@
+Video: upupa_2022_03_24_15h04m45s.mp4
+Prediction: Mésange bleue
+Confidence: 0.2311
+
+Class probabilities:
+Mésange charbonnière: 0.1353
+Moineau domestique: 0.0136
+Mésange bleue: 0.2311
+Rougegorge familier: 0.0668
+Verdier d'Europe: 0.1505
+Chardonneret élégant: 0.1743
+Pinson du Nord: 0.0679
+Mésange nonnette: 0.0094
+Mésange noire: 0.0209
+Sittelle torchepot: 0.0286
+Moineau friquet: 0.0060
+Pic épeiche: 0.0596
+Merle noir: 0.0057
+Tarin des aulnes: 0.0180
+Pinson des arbres: 0.0122

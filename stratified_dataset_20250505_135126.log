@@ -1,0 +1,279 @@
+Répertoire de sortie avec date: stratified_bird_dataset_2025-05-05
+Chargement des annotations depuis /media/dd4to/videos/videos_anon_filtered_export_only_annotated_2023-10-03.tsv...
+
+=== ANALYSE DES ESPÈCES ===
+Nombre total d'espèces: 218
+
+Espèces les plus fréquentes (Top 10):
++----------------------+--------------------+
+| Espèce               |   Nombre de vidéos |
++======================+====================+
+| Mésange charbonnière |              25668 |
++----------------------+--------------------+
+| Moineau domestique   |              15132 |
++----------------------+--------------------+
+| Mésange bleue        |              14156 |
++----------------------+--------------------+
+| Rougegorge familier  |              10069 |
++----------------------+--------------------+
+| Verdier d'Europe     |               7987 |
++----------------------+--------------------+
+| Chardonneret élégant |               7428 |
++----------------------+--------------------+
+| Pinson du Nord       |               3038 |
++----------------------+--------------------+
+| Mésange nonnette     |               2568 |
++----------------------+--------------------+
+| Mésange noire        |               2254 |
++----------------------+--------------------+
+| Sittelle torchepot   |               1254 |
++----------------------+--------------------+
+
+Espèces avec au moins 500 vidéos: 15/218
+
+Sélection finale: 15 espèces
+
+Statistiques détaillées des espèces sélectionnées:
++------+----------------------+--------------------+
+|   ID | Espèce               |   Nombre de vidéos |
++======+======================+====================+
+|    0 | Mésange charbonnière |              25668 |
++------+----------------------+--------------------+
+|    1 | Moineau domestique   |              15132 |
++------+----------------------+--------------------+
+|    2 | Mésange bleue        |              14156 |
++------+----------------------+--------------------+
+|    3 | Rougegorge familier  |              10069 |
++------+----------------------+--------------------+
+|    4 | Verdier d'Europe     |               7987 |
++------+----------------------+--------------------+
+|    5 | Chardonneret élégant |               7428 |
++------+----------------------+--------------------+
+|    6 | Pinson du Nord       |               3038 |
++------+----------------------+--------------------+
+|    7 | Mésange nonnette     |               2568 |
++------+----------------------+--------------------+
+|    8 | Mésange noire        |               2254 |
++------+----------------------+--------------------+
+|    9 | Sittelle torchepot   |               1254 |
++------+----------------------+--------------------+
+|   10 | Moineau friquet      |                942 |
++------+----------------------+--------------------+
+|   11 | Pic épeiche          |                826 |
++------+----------------------+--------------------+
+|   12 | Merle noir           |                600 |
++------+----------------------+--------------------+
+|   13 | Tarin des aulnes     |                550 |
++------+----------------------+--------------------+
+|   14 | Pinson des arbres    |                533 |
++------+----------------------+--------------------+
+
+=== CRÉATION DU DATASET ===
+Nombre de classes (espèces): 15
+Liste des espèces incluses:
+  0: Mésange charbonnière
+  1: Moineau domestique
+  2: Mésange bleue
+  3: Rougegorge familier
+  4: Verdier d'Europe
+  5: Chardonneret élégant
+  6: Pinson du Nord
+  7: Mésange nonnette
+  8: Mésange noire
+  9: Sittelle torchepot
+  10: Moineau friquet
+  11: Pic épeiche
+  12: Merle noir
+  13: Tarin des aulnes
+  14: Pinson des arbres
+Nombre total d'exemples filtrés: 93005
+Espèce: Mésange charbonnière, Nombre d'exemples: 25668
+Espèce: Moineau domestique, Nombre d'exemples: 15132
+Espèce: Mésange bleue, Nombre d'exemples: 14156
+Espèce: Rougegorge familier, Nombre d'exemples: 10069
+Espèce: Verdier d'Europe, Nombre d'exemples: 7987
+Espèce: Chardonneret élégant, Nombre d'exemples: 7428
+Espèce: Pinson du Nord, Nombre d'exemples: 3038
+Espèce: Mésange nonnette, Nombre d'exemples: 2568
+Espèce: Mésange noire, Nombre d'exemples: 2254
+Espèce: Sittelle torchepot, Nombre d'exemples: 1254
+Espèce: Moineau friquet, Nombre d'exemples: 942
+Espèce: Pic épeiche, Nombre d'exemples: 826
+Espèce: Merle noir, Nombre d'exemples: 600
+Espèce: Tarin des aulnes, Nombre d'exemples: 550
+Espèce: Pinson des arbres, Nombre d'exemples: 533
+Répartition stratifiée: 70% entraînement, 15% validation, 15% test
+Espèce Mésange charbonnière: 17967 entraînement, 3850 validation, 3851 test
+Espèce Moineau domestique: 10592 entraînement, 2269 validation, 2271 test
+Espèce Mésange bleue: 9909 entraînement, 2123 validation, 2124 test
+Espèce Rougegorge familier: 7048 entraînement, 1510 validation, 1511 test
+Espèce Verdier d'Europe: 5590 entraînement, 1198 validation, 1199 test
+Espèce Chardonneret élégant: 5199 entraînement, 1114 validation, 1115 test
+Espèce Pinson du Nord: 2126 entraînement, 455 validation, 457 test
+Espèce Mésange nonnette: 1797 entraînement, 385 validation, 386 test
+Espèce Mésange noire: 1577 entraînement, 338 validation, 339 test
+Espèce Sittelle torchepot: 877 entraînement, 188 validation, 189 test
+Espèce Moineau friquet: 659 entraînement, 141 validation, 142 test
+Espèce Pic épeiche: 578 entraînement, 123 validation, 125 test
+Espèce Merle noir: 420 entraînement, 90 validation, 90 test
+Espèce Tarin des aulnes: 385 entraînement, 82 validation, 83 test
+Espèce Pinson des arbres: 373 entraînement, 79 validation, 81 test
+Nombre total d'exemples d'entraînement: 65097
+Nombre total d'exemples de validation: 13945
+Nombre total d'exemples de test: 13963
+Nombre limité d'exemples d'entraînement: 12292
+Création des liens symboliques...
+
+=== CRÉATION DES LIENS SYMBOLIQUES POUR ENTRAÎNEMENT ===
+Nombre total d'échantillons à traiter: 12292
+Création des liens pour entraînement:   0%|          | 0/12292 [00:00<?, ?it/s]Création des liens pour entraînement:   3%|▎         | 393/12292 [00:00<00:03, 3920.84it/s]Création des liens pour entraînement:   7%|▋         | 877/12292 [00:00<00:02, 4457.02it/s]Création des liens pour entraînement:  11%|█         | 1323/12292 [00:00<00:02, 4391.08it/s]Création des liens pour entraînement:  15%|█▍        | 1798/12292 [00:00<00:02, 4530.45it/s]Création des liens pour entraînement:  19%|█▊        | 2278/12292 [00:00<00:02, 4624.67it/s]Création des liens pour entraînement:  22%|██▏       | 2741/12292 [00:00<00:02, 4470.36it/s]Création des liens pour entraînement:  28%|██▊       | 3400/12292 [00:00<00:01, 5143.66it/s]Création des liens pour entraînement:  33%|███▎      | 4074/12292 [00:00<00:01, 5641.20it/s]Création des liens pour entraînement:  38%|███▊      | 4641/12292 [00:00<00:01, 5508.87it/s]Création des liens pour entraînement:  42%|████▏     | 5206/12292 [00:01<00:01, 5550.94it/s]Création des liens pour entraînement:  47%|████▋     | 5766/12292 [00:01<00:01, 5564.36it/s]Création des liens pour entraînement:  51%|█████▏    | 6324/12292 [00:01<00:01, 5272.11it/s]Création des liens pour entraînement:  56%|█████▌    | 6855/12292 [00:01<00:01, 5183.75it/s]Création des liens pour entraînement:  60%|██████    | 7376/12292 [00:01<00:01, 4791.40it/s]Création des liens pour entraînement:  64%|██████▍   | 7862/12292 [00:01<00:01, 4425.52it/s]Création des liens pour entraînement:  68%|██████▊   | 8410/12292 [00:01<00:00, 4705.11it/s]Création des liens pour entraînement:  72%|███████▏  | 8895/12292 [00:01<00:00, 4743.96it/s]Création des liens pour entraînement:  76%|███████▋  | 9380/12292 [00:01<00:00, 4771.45it/s]Création des liens pour entraînement:  80%|████████  | 9863/12292 [00:02<00:00, 4472.60it/s]Création des liens pour entraînement:  84%|████████▍ | 10317/12292 [00:02<00:00, 4410.26it/s]Création des liens pour entraînement:  88%|████████▊ | 10763/12292 [00:02<00:00, 4358.83it/s]Création des liens pour entraînement:  91%|█████████ | 11202/12292 [00:02<00:00, 4094.66it/s]Création des liens pour entraînement:  95%|█████████▍| 11652/12292 [00:02<00:00, 4205.66it/s]Création des liens pour entraînement:  98%|█████████▊| 12077/12292 [00:02<00:00, 4168.21it/s]Création des liens pour entraînement: 100%|██████████| 12292/12292 [00:02<00:00, 4676.26it/s]
+
+Statistiques de création des liens pour entraînement:
+Total des liens créés: 12292
+Fichiers ignorés (introuvables): 0
+
+Répartition par espèce:
++----------------------+--------------------+
+| Espèce               |   Nombre de vidéos |
++======================+====================+
+| Mésange charbonnière |               1000 |
++----------------------+--------------------+
+| Moineau domestique   |               1000 |
++----------------------+--------------------+
+| Mésange bleue        |               1000 |
++----------------------+--------------------+
+| Rougegorge familier  |               1000 |
++----------------------+--------------------+
+| Verdier d'Europe     |               1000 |
++----------------------+--------------------+
+| Chardonneret élégant |               1000 |
++----------------------+--------------------+
+| Pinson du Nord       |               1000 |
++----------------------+--------------------+
+| Mésange nonnette     |               1000 |
++----------------------+--------------------+
+| Mésange noire        |               1000 |
++----------------------+--------------------+
+| Sittelle torchepot   |                877 |
++----------------------+--------------------+
+| Moineau friquet      |                659 |
++----------------------+--------------------+
+| Pic épeiche          |                578 |
++----------------------+--------------------+
+| Merle noir           |                420 |
++----------------------+--------------------+
+| Tarin des aulnes     |                385 |
++----------------------+--------------------+
+| Pinson des arbres    |                373 |
++----------------------+--------------------+
+
+Statistiques de répartition pour entraînement:
+  Minimum de vidéos par espèce: 373
+  Maximum de vidéos par espèce: 1000
+  Moyenne de vidéos par espèce: 819.5
+  Ratio max/min: 2.7
+
+=== CRÉATION DES LIENS SYMBOLIQUES POUR VALIDATION ===
+Nombre total d'échantillons à traiter: 13945
+Création des liens pour validation:   0%|          | 0/13945 [00:00<?, ?it/s]Création des liens pour validation:   3%|▎         | 370/13945 [00:00<00:03, 3686.93it/s]Création des liens pour validation:   5%|▌         | 739/13945 [00:00<00:04, 2957.13it/s]Création des liens pour validation:   9%|▉         | 1276/13945 [00:00<00:03, 3926.27it/s]Création des liens pour validation:  13%|█▎        | 1860/13945 [00:00<00:02, 4624.27it/s]Création des liens pour validation:  17%|█▋        | 2339/13945 [00:00<00:02, 4127.98it/s]Création des liens pour validation:  20%|█▉        | 2770/13945 [00:00<00:02, 3918.06it/s]Création des liens pour validation:  23%|██▎       | 3242/13945 [00:00<00:02, 4147.26it/s]Création des liens pour validation:  27%|██▋       | 3807/13945 [00:00<00:02, 4583.31it/s]Création des liens pour validation:  32%|███▏      | 4404/13945 [00:01<00:01, 4987.14it/s]Création des liens pour validation:  36%|███▌      | 4977/13945 [00:01<00:01, 5205.12it/s]Création des liens pour validation:  39%|███▉      | 5506/13945 [00:01<00:01, 5081.68it/s]Création des liens pour validation:  44%|████▍     | 6180/13945 [00:01<00:01, 5564.92it/s]Création des liens pour validation:  48%|████▊     | 6743/13945 [00:01<00:01, 5457.00it/s]Création des liens pour validation:  52%|█████▏    | 7294/13945 [00:01<00:01, 5014.86it/s]Création des liens pour validation:  56%|█████▌    | 7805/13945 [00:01<00:01, 5009.46it/s]Création des liens pour validation:  60%|█████▉    | 8313/13945 [00:01<00:01, 4953.35it/s]Création des liens pour validation:  64%|██████▎   | 8871/13945 [00:01<00:00, 5129.62it/s]Création des liens pour validation:  68%|██████▊   | 9472/13945 [00:01<00:00, 5382.31it/s]Création des liens pour validation:  72%|███████▏  | 10015/13945 [00:02<00:00, 4879.92it/s]Création des liens pour validation:  75%|███████▌  | 10514/13945 [00:02<00:00, 4842.82it/s]Création des liens pour validation:  79%|███████▉  | 11057/13945 [00:02<00:00, 5006.10it/s]Création des liens pour validation:  83%|████████▎ | 11565/13945 [00:02<00:00, 4914.09it/s]Création des liens pour validation:  86%|████████▋ | 12061/13945 [00:02<00:00, 4065.18it/s]Création des liens pour validation:  90%|████████▉ | 12494/13945 [00:02<00:00, 3852.89it/s]Création des liens pour validation:  92%|█████████▏| 12898/13945 [00:02<00:00, 3792.19it/s]Création des liens pour validation:  97%|█████████▋| 13457/13945 [00:02<00:00, 4254.89it/s]Création des liens pour validation: 100%|██████████| 13945/13945 [00:03<00:00, 4622.29it/s]
+
+Statistiques de création des liens pour validation:
+Total des liens créés: 13945
+Fichiers ignorés (introuvables): 0
+
+Répartition par espèce:
++----------------------+--------------------+
+| Espèce               |   Nombre de vidéos |
++======================+====================+
+| Mésange charbonnière |               3850 |
++----------------------+--------------------+
+| Moineau domestique   |               2269 |
++----------------------+--------------------+
+| Mésange bleue        |               2123 |
++----------------------+--------------------+
+| Rougegorge familier  |               1510 |
++----------------------+--------------------+
+| Verdier d'Europe     |               1198 |
++----------------------+--------------------+
+| Chardonneret élégant |               1114 |
++----------------------+--------------------+
+| Pinson du Nord       |                455 |
++----------------------+--------------------+
+| Mésange nonnette     |                385 |
++----------------------+--------------------+
+| Mésange noire        |                338 |
++----------------------+--------------------+
+| Sittelle torchepot   |                188 |
++----------------------+--------------------+
+| Moineau friquet      |                141 |
++----------------------+--------------------+
+| Pic épeiche          |                123 |
++----------------------+--------------------+
+| Merle noir           |                 90 |
++----------------------+--------------------+
+| Tarin des aulnes     |                 82 |
++----------------------+--------------------+
+| Pinson des arbres    |                 79 |
++----------------------+--------------------+
+
+Statistiques de répartition pour validation:
+  Minimum de vidéos par espèce: 79
+  Maximum de vidéos par espèce: 3850
+  Moyenne de vidéos par espèce: 929.7
+  Ratio max/min: 48.7
+
+=== CRÉATION DES LIENS SYMBOLIQUES POUR TEST ===
+Nombre total d'échantillons à traiter: 13963
+Création des liens pour test:   0%|          | 0/13963 [00:00<?, ?it/s]Création des liens pour test:   2%|▏         | 329/13963 [00:00<00:04, 3286.35it/s]Création des liens pour test:   5%|▍         | 682/13963 [00:00<00:03, 3425.53it/s]Création des liens pour test:   8%|▊         | 1071/13963 [00:00<00:03, 3636.22it/s]Création des liens pour test:  11%|█         | 1478/13963 [00:00<00:03, 3803.49it/s]Création des liens pour test:  15%|█▍        | 2045/13963 [00:00<00:02, 4475.12it/s]Création des liens pour test:  19%|█▉        | 2692/13963 [00:00<00:02, 5151.86it/s]Création des liens pour test:  23%|██▎       | 3280/13963 [00:00<00:01, 5387.88it/s]Création des liens pour test:  28%|██▊       | 3866/13963 [00:00<00:01, 5537.66it/s]Création des liens pour test:  32%|███▏      | 4420/13963 [00:00<00:01, 5508.64it/s]Création des liens pour test:  36%|███▌      | 5003/13963 [00:01<00:01, 5605.68it/s]Création des liens pour test:  41%|████      | 5681/13963 [00:01<00:01, 5962.92it/s]Création des liens pour test:  46%|████▌     | 6362/13963 [00:01<00:01, 6219.44it/s]Création des liens pour test:  50%|█████     | 6985/13963 [00:01<00:01, 6028.62it/s]Création des liens pour test:  54%|█████▍    | 7590/13963 [00:01<00:01, 5811.57it/s]Création des liens pour test:  59%|█████▉    | 8216/13963 [00:01<00:00, 5939.50it/s]Création des liens pour test:  63%|██████▎   | 8813/13963 [00:01<00:00, 5737.34it/s]Création des liens pour test:  67%|██████▋   | 9404/13963 [00:01<00:00, 5784.27it/s]Création des liens pour test:  72%|███████▏  | 9985/13963 [00:01<00:00, 5713.92it/s]Création des liens pour test:  76%|███████▌  | 10558/13963 [00:01<00:00, 5694.76it/s]Création des liens pour test:  80%|███████▉  | 11154/13963 [00:02<00:00, 5771.00it/s]Création des liens pour test:  84%|████████▍ | 11732/13963 [00:02<00:00, 5507.25it/s]Création des liens pour test:  88%|████████▊ | 12306/13963 [00:02<00:00, 5572.78it/s]Création des liens pour test:  92%|█████████▏| 12866/13963 [00:02<00:00, 5413.14it/s]Création des liens pour test:  96%|█████████▌| 13410/13963 [00:02<00:00, 5060.21it/s]Création des liens pour test: 100%|█████████▉| 13922/13963 [00:02<00:00, 4976.76it/s]Création des liens pour test: 100%|██████████| 13963/13963 [00:02<00:00, 5347.66it/s]
+
+Statistiques de création des liens pour test:
+Total des liens créés: 13963
+Fichiers ignorés (introuvables): 0
+
+Répartition par espèce:
++----------------------+--------------------+
+| Espèce               |   Nombre de vidéos |
++======================+====================+
+| Mésange charbonnière |               3851 |
++----------------------+--------------------+
+| Moineau domestique   |               2271 |
++----------------------+--------------------+
+| Mésange bleue        |               2124 |
++----------------------+--------------------+
+| Rougegorge familier  |               1511 |
++----------------------+--------------------+
+| Verdier d'Europe     |               1199 |
++----------------------+--------------------+
+| Chardonneret élégant |               1115 |
++----------------------+--------------------+
+| Pinson du Nord       |                457 |
++----------------------+--------------------+
+| Mésange nonnette     |                386 |
++----------------------+--------------------+
+| Mésange noire        |                339 |
++----------------------+--------------------+
+| Sittelle torchepot   |                189 |
++----------------------+--------------------+
+| Moineau friquet      |                142 |
++----------------------+--------------------+
+| Pic épeiche          |                125 |
++----------------------+--------------------+
+| Merle noir           |                 90 |
++----------------------+--------------------+
+| Tarin des aulnes     |                 83 |
++----------------------+--------------------+
+| Pinson des arbres    |                 81 |
++----------------------+--------------------+
+
+Statistiques de répartition pour test:
+  Minimum de vidéos par espèce: 81
+  Maximum de vidéos par espèce: 3851
+  Moyenne de vidéos par espèce: 930.9
+  Ratio max/min: 47.5
+Configuration mise à jour dans ./modèle_pytorch/config/config.yaml
+
+=== GÉNÉRATION DU RAPPORT D'ANALYSE ===
+Extraction d'images d'exemple à partir des vidéos...
+Rapport généré avec succès: dataset_reports/20250505/rapport_dataset.html
+Rapport généré et disponible à: dataset_reports/20250505/rapport_dataset.html
+Ouvrez ce fichier dans un navigateur pour visualiser le rapport complet.

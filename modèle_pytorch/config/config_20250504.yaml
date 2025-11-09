@@ -1,0 +1,22 @@
+data:
+  batch_size: 16
+  dataset_path: ../stratified_bird_dataset_2025-05-04
+  frame_height: 224
+  frame_width: 224
+  n_frames: 10
+  num_workers: 4
+logging:
+  run_name: 3DCNN_Video_Classifier
+  save_dir: ./logs
+  tensorboard_dir: ./logs/tensorboard
+model:
+  height: 224
+  input_frames: 10
+  num_classes: 15
+  width: 224
+training:
+  epochs: 75
+  learning_rate: 1e-4
+  optimizer: adam
+  patience: 15
+  weight_decay: 1e-5

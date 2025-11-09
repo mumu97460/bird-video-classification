@@ -1,0 +1,43 @@
+{
+    "data": {
+        "batch_size": 8,
+        "dataset_path": "bird_dataset",
+        "frame_size": [
+            224,
+            224
+        ],
+        "frame_step": 2,
+        "n_frames": 10,
+        "num_workers": 4
+    },
+    "logging": {
+        "eval_freq": 1,
+        "log_dir": "./logs",
+        "run_name": "3DCNN_lr0.001_bs8_adam_ep75_20250502_113810",
+        "save_dir": "./logs",
+        "save_top_k": 3,
+        "tensorboard": true,
+        "tensorboard_dir": "./logs/tensorboard"
+    },
+    "model": {
+        "height": 224,
+        "input_frames": 10,
+        "name": "r3d_18",
+        "num_classes": 10,
+        "pretrained": true,
+        "width": 224
+    },
+    "training": {
+        "epochs": 75,
+        "learning_rate": 0.001,
+        "lr_scheduler": "reduce_on_plateau",
+        "lr_scheduler_params": {
+            "factor": 0.5,
+            "min_lr": 1e-05,
+            "patience": 3
+        },
+        "optimizer": "adam",
+        "patience": 7,
+        "weight_decay": 0.0001
+    }
+}
